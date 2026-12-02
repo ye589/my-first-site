@@ -34,7 +34,7 @@ export function Contact() {
   
   // 기본 데이터
   const defaultInfo = {
-    name: "김지우",
+    name: "김이현",
     title: "단국대학교 도시계획부동산학부 ",
     company: "",
     experience: "부동산학전공",

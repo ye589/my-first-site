@@ -25,20 +25,18 @@ export default function Awards() {
                 Academic Achievement
               </li>
               <li>
-                <span className="font-medium">TOEIC 890</span>
-              </li>
-              <li>
-                <span className="font-medium">TOEFL 96</span>
+                <span className="font-medium">TOEIC835
+                </span>
               </li>
               <li>
                 <span className="font-medium">
-                  MOS Office Specialist (Excel · PowerPoint · Word)
+              
                 </span>{" "}
-                — Full Certification
+             
               </li>
               <li>
                 <span className="font-medium">
-                  우수상 — 단러닝클럽 Best Practice 선정
+          
                 </span>
               </li>
             </ul>
@@ -84,7 +82,7 @@ export default function Awards() {
               {/* RT 동아리 */}
               <div>
                 <h4 className="font-medium mb-1">
-                  R.T Real Estate Trust Club — Vice President
+                  R.T Real Estate Trust Club — 동아리 부회장
                 </h4>
                 <ul className="list-disc list-inside space-y-1">
                   <li>신탁·법 구조 스터디 운영 및 발표</li>

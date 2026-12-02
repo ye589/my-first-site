@@ -23,8 +23,8 @@ export function Footer() {
   // 기본 데이터
   const defaultInfo = {
     showFooter: true,
-    name: "김지우",
-    description: "JIWOO KIM",
+    name: "김이현",
+    description: "IHYEON KIM",
     showQuickLinks: true,
     quickLinksTitle: "빠른 링크",
     showContactInfo: true,
