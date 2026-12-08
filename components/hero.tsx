@@ -48,8 +48,8 @@ export function Hero() {
   const defaultInfo = {
     greeting: "Profile",
     name: "김이현",
-    title: "Real Estate Studies, Dankook University",
-    description: "국제학 기반의 분석력을 바탕으로 실무 프로젝트를 수행하며,\n신탁·법 구조·경매·도시 분석 중심의 부동산 실무 역량을 강화하고 있습니다.",
+    title: "Dankook University",
+    description: "국제학 기반의 분석적 사고를 바탕으로 다양한 프로젝트를 수행하며, 데이터 분석 및 문제 해결 역량을 키워왔습니다.",
     profileImage: "",
     backgroundImage: "",
     backgroundVideo: "",

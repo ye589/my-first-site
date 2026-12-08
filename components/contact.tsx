@@ -45,7 +45,7 @@ export function Contact() {
     workTime: "평일 09:00 - 18:00",
     responseTime: "",
     sectionTitle: "Contact",
-    sectionSubtitle: "프로젝트 문의나 협업 제안을 기다리고 있습니다. 편하신 방법으로 연락주세요!",
+    sectionSubtitle: "",
     qrTitle: "QR 코드로 연락처 저장",
     qrSubtitle: "스캔하면 연락처가 자동으로 저장됩니다",
     bottomMessage: " 프로젝트가 더 명확해지고, 더 효과적으로 전달될 수 있도록 함께 고민하겠습니다.",

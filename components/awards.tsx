@@ -29,6 +29,10 @@ export default function Awards() {
                 </span>
               </li>
               <li>
+  <span className="font-medium">단러닝클럽 Best Practice 공모전</span>
+  {" "}— 우수상 
+</li>
+<li>
                 <span className="font-medium">
               
                 </span>{" "}
