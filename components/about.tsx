@@ -99,7 +99,7 @@ export function About() {
     title: "Academic Background",
     subtitle: ".",
     background: {"image":"","video":"","color":"#ffffff","opacity":0.1},
-    experienceCards: [{"icon":"graduation","title":"George Mason University","period":" (Global Affairs, B.A.)","description":""},{"icon":"graduation","title":"Dankook University ","period":"(Real Estate Studies)","description":"Yongin, South Korea"}],
+    experienceCards: [{"icon":"graduation","title":"George Mason University","period":" (Global Affairs, B.A.)","description":"Completed 3rd Year, 1st Semester"},{"icon":"graduation","title":"Dankook University ","period":"(Real Estate Studies)","description":"Graduated Feb 2026"}],
     skills: [{"icon":"lineChart","title":"1. Structural & Analytical Thinking","description":"• 복잡한 정보와 자료를 핵심 내용과 주요 쟁점 중심으로 분석·정리\n• 여러 요소 간의 관계를 파악하고 논리적인 구조로 정리"},{"icon":"edit","title":"2. Research & Information Analysis","description":"• 다양한 자료를 조사하고 비교하여 주요 특징과 차이점 도출\n• 조사 결과를 바탕으로 프로젝트 주제에 대한 분석 및 인사이트 도출"},{"icon":"pieChart","title":"Documentation & Communication","description":"• 조사·분석 결과를 보고서, 발표 자료 등으로 정리\n                                               \n• 프로젝트 수행 과정에서 자료와 의견을 공유하고 결과물 도출"},{"icon":"code","title":"Tools","description":"• MS Office (Excel, Word, PowerPoint) 활용"}],
     storyTitle: "나의 이야기",
     story: ["저는 George Mason University(Global Affairs)에서\n국가별 도시 구조·정책 체계·시장 메커니즘을 비교·분석하며\n국제적 시각을 다졌습니다.\n도시정책과 경제 구조가 시장과 산업 전반에 미치는 영향을 이해하고, 다양한 관점에서 사회·경제 현상을 바라보는 시각을 길렀습니다.","단국대학교 부동산학과에서는\n시장 분석, 도시계획, 개발·정비, 신탁·경매 등\n실무와 맞닿아 있는 핵심 분야를 중심으로 학습해왔습니다.\n또한 국제학에서 익힌 비교·정책 분석 관점을\n부동산의 제도·시장·실무 지식과 결합해\n복잡한 정보를 명확하게 정리하고 해석하는 역량을 키웠습니다.\n","이 포트폴리오는 이러한 학업과 프로젝트 경험을 통해 쌓아온 저의 관심 분야와 역량을 정리한 결과입니다."],
